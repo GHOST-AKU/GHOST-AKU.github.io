@@ -1,5 +1,7 @@
 # GHOST_AKU 的个人网站
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0V82CLC7G)
+
 [![Website](https://img.shields.io/badge/website-ghost--aku.github.io-234bf2)](https://ghost-aku.github.io/)
 [![GitHub Pages](https://img.shields.io/badge/deployed%20with-GitHub%20Pages-222)](https://pages.github.com/)
 
